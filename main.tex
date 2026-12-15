@@ -58,10 +58,12 @@ non-exact finite free complex in degrees \(0,\ldots,d\) with finite-length
 homology and total rank \(2^d\) has ranks \(\binom dj\) in every degree.
 For a module of finite length and finite projective dimension, equality
 characterizes quotients by systems of parameters that form regular sequences.
-Over Cohen--Macaulay rings this proves the conjecture of VandeBogert and
-Walker on the isomorphism type of the complex. In every equicharacteristic
-and mixed characteristic we give counterexamples over two-dimensional
-complete local domains of depth one. The proof bounds each differential
+The Koszul rigidity conjectured by VandeBogert and Walker holds over
+every Cohen--Macaulay local ring. Without this hypothesis rigidity can
+first fail in dimension two, where we give complete local domains of
+depth one in every equal and mixed characteristic. This dichotomy
+concerns the scope of the universal assertion and does not characterize
+the individual rings with rigidity. The proof bounds each differential
 rank by a normalized length. On a blowup, a Vandermonde average of Euler
 characteristics isolates one differential at a time.
 \end{abstract}
@@ -142,10 +144,14 @@ prime \(p\). In each case the complex has ranks \((1,2,1)\), has nonzero
 first homology, and is not quasi-isomorphic to any Koszul complex.
 \end{mainthm}
 
-Thus Conjecture~1.11 holds as stated throughout the Cohen--Macaulay
-class, including mixed characteristic \((0,2)\). The negative assertion
-is existential in each characteristic. It makes no claim that every
-non-Cohen--Macaulay ring admits a counterexample.
+The dichotomy is between Koszul rigidity over all Cohen--Macaulay
+local rings and its failure in general starting in dimension two.
+It gives no characterization of the individual rings with rigidity.
+Indeed, when \(d=1\), even at depth zero, exactness at a nonmaximal
+prime forces \(b_0=b_1\), hence both are one at equality.
+The sole entry \(x\) is a nonunit by nonexactness and is a unit at
+every nonmaximal prime, so \(\sqrt{(x)}=\m\) and \(P\cong K(x;R)\).
+Thus dimension two is optimal.
 
 \subsection*{How to recover an individual rank}
 For \(d>0\) put
@@ -153,7 +159,9 @@ For \(d>0\) put
  r_i=\sum_{j=i}^d(-1)^{j-i}b_j\quad(1\le i\le d),
  \qquad r_0=r_{d+1}=0.
 \end{equation}
-A tiny complex is split exact off the closed point. Thus over a domain
+A tiny complex is locally split exact on the punctured spectrum.
+Indeed, localization at any nonmaximal prime gives a bounded exact
+complex of free modules, hence a contractible complex. Thus over a domain
 \(r_i\) is the rank of \(\partial_i\) over the fraction field and
 \(b_j=r_j+r_{j+1}\). We seek the upper bounds
 \(r_i\le\binom{d-1}{i-1}\) at equality.
@@ -206,7 +214,20 @@ intervals and averaging makes both of their contributions zero.
 
 The connection between multiplicity and individual Betti numbers appears
 in the work of Iyengar, Ma, and Walker on Ulrich modules and their limits
-\cite[Theorems~4.6 and~5.16]{IMW22}. We build on the blowup method of
+\cite[Theorems~4.6 and~5.16]{IMW22}. The anonymous September 2026
+preprint \cite[Theorem~1.3]{Anon26} gives the sharp bound
+\(\ell_A(M)\ge s^d\beta_j^A(M)/\binom dj\) for a finite-length module
+over an equicharacteristic regular local ring \((A,\m)\) of dimension
+\(d\ge1\) when all entries of its minimal resolution lie in \(\m^s\).
+Its Theorem~1.2 bounds every term rank of a minimal short complex in
+characteristic \(p>0\) by means of Dutta multiplicity. Section~\ref{sec:average}
+explains how this recovers the term bound in \eqref{eq:uniform} in
+characteristic \(p\) and how it combines with Corollary~\ref{cor:entries}
+at equality.
+
+Proposition~\ref{prop:C} bounds each alternating tail \(r_i\) exactly
+for arbitrary integral gaps, in mixed as well as equal characteristic.
+We build on the blowup method of
 \cite[Theorem~2.1]{Ope26a} and \cite[Theorem~1.5]{Ma26}, which gives a
 lower estimate in terms of \(b_0\) with a lower-order error. Allowing
 unequal shifts and omitting the block indexed by \(i\) selects the
@@ -589,7 +610,7 @@ The Euler characteristic identity we need is
                       \chi_B(S)-\chi_B(E)=2^d L .
 \end{equation}
 In mixed characteristic this is \cite[Proposition~3.2, (3.4)]{PW26}.
-For residue characteristic two, the lower estimate in \eqref{eq:square}
+In mixed characteristic \((0,2)\), the lower estimate in \eqref{eq:square}
 is precisely \cite[\S4, Lemma~4.1 and (4.4)--(4.5)]{PW26}, with
 \(e_0=\lambda H_0(E_B)\). These results apply to the present \(D\)
 because the proof there uses the Galois normalization over \(A\), closed
@@ -698,6 +719,14 @@ sequence of \eqref{eq:ses}. In particular \(c_0=0\). Since
 \end{equation}
 When \(2\) is invertible all \(c_i\) vanish by the section
 \(uv\mapsto (u\otimes v+v\otimes u)/2\).
+
+In mixed characteristic \((0,2)\), put
+\(u_i(C)=\lambda(H_i(C_B)[2])=\lambda(H_i(C_B)/2H_i(C_B))\)
+by additivity. The norm \(uv\mapsto u\otimes v+v\otimes u\) lifts
+\(2\,1_{S_B}\) through \(T_B\), so the boundary factors through
+\(H_i(S_B)/2H_i(S_B)\) and the two-torsion comparison
+\cite[Lemma~4.1]{PW26}, which uses injectivity of \(2\) on free
+\(D\)-modules, gives \(c_i\le u_i(S)=u_i(E)\le e_i\) for \(i\ge2\).
 
 If \(\operatorname{char}D=2\), the Frobenius sequence is exact directly
 over \(D\). For a free module \(U\) and \(\Fr(z)=z^2\) it is
@@ -1117,6 +1146,49 @@ for \(r_j\) and \(r_{j+1}\), using \(r_0=r_{d+1}=0\) at the ends and
 Pascal's identity once more, to obtain the second.
 \end{proof}
 
+\subsection*{Term ranks in positive characteristic}
+The positive interpolation in \cite[\S3.3, Lemma~3.5]{Anon26} selects
+one Betti number at equally spaced nodes. Here the discrete primitive
+is constant on each side of a chosen gap, so it selects the alternating
+tail \(r_i\) even for unequal gaps. Upper bounds on the \(b_j\) alone
+cannot be subtracted to obtain this estimate.
+
+To see the overlap for the term ranks, suppose \(\operatorname{char}D=p\)
+and \(J(P)\subseteq H\) for an \(\n\)-primary ideal \(H\) of \(D\).
+Put \(T=\kappa+H\). For parameters \(y\) in \(H\), \(T\) lies between
+\(\kappa[[y]]\) and its finite module \(D\), so it is finite over
+\(\kappa[[y]]\). It is a complete local domain of dimension \(d\)
+with maximal ideal \(H\), since the inverse of any element with nonzero
+constant term again lies in \(T\). The positive powers of \(H\) agree
+in both rings and \(D/T\) is finite-dimensional over \(\kappa\).
+Thus the Hilbert functions differ by a constant and \(e(T)=e(H,D)\).
+
+The same matrices define a minimal tiny complex \(P_T\), since
+\(T_h=D_h\) for \(0\ne h\in H\) and \(b_0>0\) by Lemma~\ref{lem:length}.
+At each Frobenius power the quotient of the complexes over \(D\) and
+\(T\) has terms \((D/T)^{b_j}\), hence Euler characteristic zero by
+generic exactness. The residue fields agree, so the Frobenius limits
+give \(\chi_\infty^T(P_T)=\chi_\infty^D(P)=L\), the last equality by
+\cite[Remark~1.4, Definition~2.4 and Theorem~2.9]{Ma26} and
+Lemma~\ref{lem:length}. Thus \cite[Theorem~1.2]{Anon26} gives
+\[
+               \binom dj L\ge e(H,D)b_j\qquad(0\le j\le d).
+\]
+For entries in \((w)^sD^{\mathrm{perf}}\), raising the finitely many
+coefficients in their expressions to a common power \(q=p^e\) puts
+the entries of the Frobenius pullback in \(H=(w)^{sq}D\).
+Its Dutta multiplicity is \(q^dL\) by the Frobenius limit, while
+\(e(H,D)=(sq)^d\mu\). Cancelling \(q^d\) recovers the second bound
+in \eqref{eq:uniform}.
+
+At total rank equality over the Galois normalization, take \(H=J(P)\).
+By \eqref{eq:total} no contractible pair can be cancelled, so \(H\)
+is proper. The bottom differential is surjective
+off the closed point, so \(H\) is \(\n\)-primary. For a parameter
+reduction \((z)\subseteq H\) as in Section~\ref{sec:proof},
+Corollary~\ref{cor:entries} and Lemma~\ref{lem:params} give
+\(L=\lambda(B/HB)\le e((z),D)=e(H,D)\).
+Thus \(b_j\le\binom dj\), with equality throughout by summation.
 
 \section{Proof of Theorem~\ref{thm:A}}\label{sec:proof}
 
@@ -1136,7 +1208,12 @@ contractible pair could otherwise be cancelled in violation of
 New Intersection Theorem gives \(H_0(P)\ne0\) already over \(R\).
 
 If the residue field has characteristic zero, \(R\) contains \(\Q\).
-Apply the reduction at the end of the proof of
+First pass to \(\widehat R\) and \(P\otimes_R\widehat R\).
+Completion is faithfully flat and preserves dimension and residue field,
+so homology commutes with this base change and each finite homology
+length is preserved. By the Cohen structure theorem,
+\(\widehat R\cong k[[X_1,\ldots,X_n]]/\mathfrak b\), a quotient of a
+complete regular local \(\Q\)-algebra. Now apply the reduction at the end of the proof of
 \cite[Theorem~5.1, pp.~16--17 of the preprint]{VW25}, using
 \cite[Lemmas~4.1, 4.2 and the discussion following Lemma~4.4]{KR00}.
 It gives a local ring of prime characteristic and a free complex with
@@ -1160,7 +1237,7 @@ Hilbert--Samuel functions gives the dimension.
 
 Quotient \(C\) by a minimal prime of dimension \(d\) to get a complete
 local domain \((D_0,\n_0,\kappa)\). Denote the new complex by \(P^0\).
-The closed fiber is supported at \(\n_0\). Contractions off the closed
+The closed fiber is supported at \(\n_0\). Local contractions off the closed
 point survive arbitrary base change, and minimality survives local
 base change. In particular \(H_0(P^0)=H_0(P)\otimes_R D_0\ne0\), as
 is seen by passing to the residue field. These observations preserve
@@ -1308,6 +1385,12 @@ Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical 
 \begin{thebibliography}{MMRS26}
 \small
 \setlength{\itemsep}{3pt plus 1pt}
+
+\bibitem[Anon26]{Anon26}
+Anonymous,
+\href{https://mark-walker-22.github.io/lech_equal_characteristic_v4.pdf}{\emph{Sparse syzygy columns and Lech's conjecture in equal characteristic}},
+preprint, September 2026, available on
+\href{https://mark-walker-22.github.io/Lech.html}{M.~E. Walker's project page}.
 
 \bibitem[AB93]{AB93}
 L.~L. Avramov and R.-O. Buchweitz,

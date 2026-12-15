@@ -1,10 +1,10 @@
 cff-version: "1.2.0"
 message: "Please cite the preprint by Peiwei Wu and Qian Peng when using these results or the accompanying program."
 title: "Equality in Avramov's Total Rank Conjecture Across All Characteristics and the Cohen–Macaulay Dichotomy for VandeBogert–Walker's Conjecture"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-15"
 repository-code: "https://github.com/zxcipo753/total-rank-equality-vandebogert-walker-dichotomy"
-doi: "10.5281/zenodo.25222914"
+doi: "10.5281/zenodo.25223652"
 authors:
   - family-names: Wu
     given-names: Peiwei
@@ -31,7 +31,7 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0009-2486-2485"
   year: 2026
   date-released: "2026-12-15"
-  doi: "10.5281/zenodo.25222914"
+  doi: "10.5281/zenodo.25223652"
   url: "https://github.com/zxcipo753/total-rank-equality-vandebogert-walker-dichotomy"
 keywords:
   - total rank conjecture
